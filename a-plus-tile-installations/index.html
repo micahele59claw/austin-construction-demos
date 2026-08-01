@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A-Plus Tile Installations | Construction Services in Austin, TX</title>
+    <meta name="description" content="A-Plus Tile Installations - Trusted construction company in Austin, Texas. {{SERVICES_SUMMARY}}">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #d35400;
+            --dark: #1a1a1a;
+            --light: #f5f5f5;
+            --gray: #666;
+        }
+        body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; color: var(--dark); }
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, #2c3e50 100%);
+            color: #fff;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        .logo { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.5px; }
+        .logo span { color: var(--primary); }
+        nav ul { display: flex; list-style: none; gap: 2rem; }
+        nav a { color: #fff; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        nav a:hover { color: var(--primary); }
+        .hero {
+            background: linear-gradient(135deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.4) 100%),
+                        url('https://images.unsplash.com/photo-1541888946425-d81bb192b9db?w=1600') center/cover;
+            color: #fff;
+            text-align: center;
+            padding: 6rem 2rem;
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.3rem; max-width: 600px; margin-bottom: 2rem; }
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: #fff;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 5px 20px rgba(0,0,0,0.3); }
+        section { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+        .section-title { text-align: center; font-size: 2.2rem; margin-bottom: 0.5rem; }
+        .section-subtitle { text-align: center; color: var(--gray); margin-bottom: 3rem; font-size: 1.1rem; }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .service-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            border-top: 4px solid var(--primary);
+        }
+        .service-card:hover { transform: translateY(-5px); }
+        .service-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+        .service-card h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+        .service-card p { color: var(--gray); }
+        .about { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+        .about-text h2 { font-size: 2rem; margin-bottom: 1rem; }
+        .about-text p { margin-bottom: 1rem; color: var(--gray); }
+        .about-img { border-radius: 12px; overflow: hidden; box-shadow: 0 5px 25px rgba(0,0,0,0.15); }
+        .about-img img { width: 100%; display: block; }
+        .stats { display: flex; justify-content: center; gap: 3rem; margin: 3rem 0; flex-wrap: wrap; }
+        .stat { text-align: center; }
+        .stat .num { font-size: 2.5rem; font-weight: 700; color: var(--primary); }
+        .stat .label { color: var(--gray); }
+        .contact { background: var(--light); padding: 4rem 2rem; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 1000px; margin: 0 auto; align-items: start; }
+        .contact-info h2 { font-size: 2rem; margin-bottom: 1rem; }
+        .contact-detail { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+        .contact-detail .icon { font-size: 1.5rem; }
+        .contact-detail .label { font-weight: 600; }
+        .contact-detail .value { color: var(--gray); }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 0.8rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        .contact-form button {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .contact-form button:hover { opacity: 0.9; }
+        footer { background: var(--dark); color: #999; text-align: center; padding: 2rem; }
+        footer a { color: #999; }
+        @media (max-width: 768px) {
+            .about, .contact-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2rem; }
+            nav ul { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">A-Plus Tile<span>.construction</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <h1>A-Plus Tile Installations</h1>
+        <p>Tile work with clean lines and no shortcuts.</p>
+        <a href="#contact" class="btn">Get a Free Estimate</a>
+    </div>
+
+    <section id="services">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Trusted construction services in Austin, Texas</p>
+        <div class="services-grid">
+                        <div class="service-card">
+                <div class="service-icon">🔲</div>
+                <h3>Tile Installation</h3>
+                <p>Floor, wall, and backsplash tile set with precision.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚿</div>
+                <h3>Shower & Bath Tile</h3>
+                <p>Waterproofed shower builds and custom tile work.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🏠</div>
+                <h3>Flooring</h3>
+                <p>Tile, stone, and hard surface flooring.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">✨</div>
+                <h3>Custom Design</h3>
+                <p>Patterns, mosaics, and feature walls.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about">
+            <div class="about-text">
+                <h2>About A-Plus Tile</h2>
+                <p>A-Plus Tile Installations installs tile across Austin. Floors, showers, backsplashes, and custom work, set level and grouted clean.</p>
+                <p>Tile cannot hide a bad install. Every line shows. We take the time to set it right.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <div class="num">15+</div>
+                        <div class="label">Years in Austin</div>
+                    </div>
+                    <div class="stat">
+                        <div class="num">405+</div>
+                        <div class="label">Projects Completed</div>
+                    </div>
+                    <div class="stat">
+                        <div class="num">100%</div>
+                        <div class="label">Licensed & Insured</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1503387762-592de58ef1cc?w=800" alt="Construction project">
+            </div>
+        </div>
+    </section>
+
+    <div class="contact" id="contact">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+                <p style="color: var(--gray); margin-bottom: 2rem;">Ready to start your next construction project? Contact us today for a free consultation and estimate.</p>
+                <div class="contact-detail">
+                    <div class="icon">📞</div>
+                    <div>
+                        <div class="label">Phone</div>
+                        <div class="value">(512) 851-8453</div>
+                    </div>
+                </div>
+                <div class="contact-detail">
+                    <div class="icon">📍</div>
+                    <div>
+                        <div class="label">Address</div>
+                        <div class="value">Austin, TX 78704</div>
+                    </div>
+                </div>
+                <div class="contact-detail">
+                    <div class="icon">🕐</div>
+                    <div>
+                        <div class="label">Hours</div>
+                        <div class="value">Mon-Fri: 7AM - 6PM | Sat: 8AM - 2PM</div>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="alert('Thank you! We will get back to you shortly.'); return false;">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="tel" placeholder="Your Phone">
+                <textarea placeholder="Tell us about your project" rows="4" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 A-Plus Tile Installations. All rights reserved. | Licensed & Insured in Texas</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,26 @@
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "/home/node/.openclaw/workspace/austin-construction/websites/l-r-s-service-company"
+publishOrigin = "default"
+base = "/home/node/.openclaw/workspace/austin-construction/websites/l-r-s-service-company"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]

@@ -1,0 +1,26 @@
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "/home/node/.openclaw/workspace/austin-construction/websites/j-i-specialty-service"
+publishOrigin = "default"
+base = "/home/node/.openclaw/workspace/austin-construction/websites/j-i-specialty-service"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
